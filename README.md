@@ -1,5 +1,5 @@
 
-# Coffee Sales Dashboard | Excel
+# Interactive Coffee Sales Dashboard | Excel
 
 <img width="1104" height="564" alt="Screenshot 2026-12-21 at 2 15 48 PM" src="https://github.com/user-attachments/assets/6ec304e9-17b2-4b0d-ade7-a785ab471a7e" />
 
